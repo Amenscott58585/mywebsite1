@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+        }
+
+        /* Navbar */
+        .nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            background: rgba(0,0,0,0.4);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Card style */
+        .card {
+            background: rgba(255,255,255,0.05);
+            width: 70%;
+            margin: 40px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        img {
+            border-radius: 50%;
+            border: 3px solid white;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 12px 22px;
+            border: none;
+            background: #2563eb;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        #msg {
+            margin-top: 10px;
+            color: #38bdf8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<div class="card" id="home">
+    <h1>My Portfolio 🚀</h1>
+
+    <img src="https://i.imgur.com/4M34hi2.png" width="150">
+
+    <p>Welcome to my first real website</p>
+
+    <button onclick="document.getElementById('msg').innerText='You clicked it! 🎉'">
+        Click me
+    </button>
+
+    <p id="msg"></p>
+</div>
+
+<div class="card" id="about">
+    <h2>About Me</h2>
+    <p>I am learning HTML, CSS, and JavaScript step by step.</p>
+</div>
+
+<div class="card" id="projects">
+    <h2>Projects</h2>
+    <p>✔️ First Website<br>✔️ Button Click App<br>✔️ Contact Page</p>
+</div>
+
+<div class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Email: demo@example.com</p>
+</div>
+
+</body>
+</html>
